@@ -32,7 +32,9 @@ The courier takes screenshots of the day's orders, and BestRoute reads the addre
 *React, TypeScript, Vite, PWA, openrouteservice*
 
 ### Prompty (still in progress)
-A pixel-art game about running a country. You're up against a rival, and you make your decisions by writing out your plans in your own words. Each round, the economy, public trust and different groups of voters react to what you did, the country's map grows and changes with the seasons, and a newspaper reports on your term. It ends on election night.
+A pixel-art game about running a country. [See it here](https://prompty.lol).
+
+You're up against a rival, and you make your decisions by writing out your plans in your own words. Each round, the economy, public trust and different groups of voters react to what you did, the country's map grows and changes with the seasons, and a newspaper reports on your term. It ends on election night.
 
 It's still in progress: right now I'm building the visuals (the governor's desk, the country map, the opening briefing and the election night newspaper).
 
