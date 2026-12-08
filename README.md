@@ -41,14 +41,14 @@ It's still in progress: right now I'm building the visuals (the governor's desk,
 *React, TypeScript, TanStack Start*
 
 ### [BizLens](https://github.com/G10rga/BizLens)
-Cash-flow forecasting for small businesses in Georgia. Built with my team, [D.O.T](https://d-o-t.space). The [live demo](https://bizlens.g1orga.dev) is offline for now.
+Cash-flow forecasting for small businesses in Georgia. Built with my team, [D.O.T](https://d-o-t.space). [Try it live](https://bizlens.g1orga.dev).
 
 Picture a bakery owner who logs sales at the till or snaps a photo of a fiscal receipt. BizLens weighs that against rent, salaries and supplier payments, forecasts cash 30, 60 and 90 days ahead, and warns them before money runs short. The forecast knows about Orthodox holidays, fasting periods and tourist season, and the app works in Georgian and English.
 
 *React, Flask, SQLAlchemy, Prophet, RapidOCR*
 
 ### [AI Skills Digital Passport](https://github.com/G10rga/AI-Skills-Digital-Passport)
-A record of AI skills that anyone can verify. My team, [D.O.T](https://d-o-t.space), built it for the BTU AI Skills Digital Passport hackathon, and I wrote the core backend. The [live demo](https://aipassport.g1orga.dev) is offline for now.
+A record of AI skills that anyone can verify. My team, [D.O.T](https://d-o-t.space), built it for the BTU AI Skills Digital Passport hackathon, and I wrote the core backend. [Try it live](https://aipassport.g1orga.dev).
 
 Every student has one permanent passport, and each confirmed skill adds a new version. Each version is hashed, signed by the university and anchored on-chain, so an employer can check it with a code, a QR code or the PDF itself, with no login needed. If someone edits the PDF, the check fails.
 
