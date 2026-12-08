@@ -32,7 +32,7 @@ The courier takes screenshots of the day's orders, and BestRoute reads the addre
 *React, TypeScript, Vite, PWA, openrouteservice*
 
 ### Prompty (still in progress)
-A pixel-art game about running a country. [See it here](https://prompty.lol).
+A pixel-art game about running a country, which I'm building with my team, [D.O.T](https://d-o-t.space). [See it here](https://prompty.lol).
 
 You're up against a rival, and you make your decisions by writing out your plans in your own words. Each round, the economy, public trust and different groups of voters react to what you did, the country's map grows and changes with the seasons, and a newspaper reports on your term. It ends on election night.
 
@@ -41,14 +41,14 @@ It's still in progress: right now I'm building the visuals (the governor's desk,
 *React, TypeScript, TanStack Start*
 
 ### [BizLens](https://github.com/G10rga/BizLens)
-Cash-flow forecasting for small businesses in Georgia. Built with a team. The [live demo](https://bizlens.g1orga.dev) is offline for now.
+Cash-flow forecasting for small businesses in Georgia. Built with my team, [D.O.T](https://d-o-t.space). The [live demo](https://bizlens.g1orga.dev) is offline for now.
 
 Picture a bakery owner who logs sales at the till or snaps a photo of a fiscal receipt. BizLens weighs that against rent, salaries and supplier payments, forecasts cash 30, 60 and 90 days ahead, and warns them before money runs short. The forecast knows about Orthodox holidays, fasting periods and tourist season, and the app works in Georgian and English.
 
 *React, Flask, SQLAlchemy, Prophet, RapidOCR*
 
 ### [AI Skills Digital Passport](https://github.com/G10rga/AI-Skills-Digital-Passport)
-A record of AI skills that anyone can verify. We built it as a team for the BTU AI Skills Digital Passport hackathon, and I wrote the core backend. The [live demo](https://aipassport.g1orga.dev) is offline for now.
+A record of AI skills that anyone can verify. My team, [D.O.T](https://d-o-t.space), built it for the BTU AI Skills Digital Passport hackathon, and I wrote the core backend. The [live demo](https://aipassport.g1orga.dev) is offline for now.
 
 Every student has one permanent passport, and each confirmed skill adds a new version. Each version is hashed, signed by the university and anchored on-chain, so an employer can check it with a code, a QR code or the PDF itself, with no login needed. If someone edits the PDF, the check fails.
 
