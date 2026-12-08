@@ -24,6 +24,20 @@ There are seven games on one account: one for each of the top five leagues, one 
 
 *React, Python*
 
+### BestRoute
+A free route planner for a delivery courier in Tbilisi. [Try it live](https://bestroute.metroz.me).
+
+The courier takes screenshots of the day's orders, and BestRoute reads the addresses and order numbers right on the phone (Georgian, Russian or Latin script). It finds each address through Yandex, Google and OpenStreetMap and marks any pin it isn't sure about. A wrong pin takes two taps to fix. Then it works out the fastest order using real driving times and sends the route to Yandex Navigator. It installs on a phone like an app.
+
+*React, TypeScript, Vite, PWA, openrouteservice*
+
+### Prompty (still in progress)
+A pixel-art game about running a country. You're up against a rival, and you make your decisions by writing out your plans in your own words. Each round, the economy, public trust and different groups of voters react to what you did, the country's map grows and changes with the seasons, and a newspaper reports on your term. It ends on election night.
+
+It's still in progress: right now I'm building the visuals (the governor's desk, the country map, the opening briefing and the election night newspaper).
+
+*React, TypeScript, TanStack Start*
+
 ### [BizLens](https://github.com/G10rga/BizLens)
 Cash-flow forecasting for small businesses in Georgia. Built with a team. The [live demo](https://bizlens.g1orga.dev) is offline for now.
 
